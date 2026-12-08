@@ -1,0 +1,15 @@
+# Gmail fast-path cleanup — SHA-256 reference hashes
+# Version: 2026-12-07-r7 (Round 7)
+# Recorded: 2026-12-08, from the VM source-of-truth copy.
+# The same hashes are published in the README "Laptop gate" section —
+# the README is the record outside the zip. Regenerate after every edit;
+# a stale hash is worse than none.
+#
+# Verify on the laptop (PowerShell):
+#   Get-FileHash .\gmail_fastpath.py -Algorithm SHA256 | Format-List
+#   Get-FileHash .\test_gmail_fastpath.py -Algorithm SHA256 | Format-List
+# Compare the full 64 characters, case-insensitively.
+# Line count of gmail_fastpath.py: 844. Test suite: 38 tests, OK.
+
+e0e3fdcd3028d43c5c32774ca8f591d7dd162379d81bf06799bab644256002e3  gmail_fastpath.py
+846c0f88780303cd75f72d94777d3a4bcf0f7d9fd8cd6381586280c9fab5dc43  test_gmail_fastpath.py
