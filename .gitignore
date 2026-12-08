@@ -1,0 +1,19 @@
+# Gmail fast-path cleanup — files that must never be committed.
+# (Public repo: this file ships with the repo so a clone never leaks
+# Google OAuth credentials.)
+
+# Python
+__pycache__/
+*.pyc
+
+# Google OAuth credentials — NEVER commit these. You create them
+# locally per the README (client_secret.json, token-*.json).
+client_secret*.json
+token*.json
+credentials*.json
+*.pickle
+
+# Local virtualenvs (the vendored .venv-test stays local)
+.venv/
+venv/
+.venv-test/
